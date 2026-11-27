@@ -1,7 +1,6 @@
 # AccuKnox Assignment - Mohi Arya
 
 ## How to run
-
 ## Assumptions
 
 ## Problem Statement 1
